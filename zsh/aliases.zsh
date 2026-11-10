@@ -11,9 +11,9 @@ alias pull_deck_documents='push diogenes:/home/diogenes/Files/Documents/ $HOME/D
 alias pull_deck_path=''
 alias pull_deck_videos='push diogenes:/home/diogenes/Files/Videos/ $HOME/Videos/'
 alias pull_deck_videos_shared='push diogenes:/home/diogenes/Files/Videos/shared/ $HOME/Videos/shared'
-alias pull_phone_shared='push phone:~/storage/shared/ $HOME/Synthesis/ -e "ssh -p 8022"'
+alias pull_phone_shared='push phone:~/storage/shared/ $HOME/Synthesis/ -e "ssh -p 8022" --exclude="/Android/"'
 
 alias push_deck_documents='push $HOME/Documents/ diogenes:/home/diogenes/Files/Documents/'
 alias push_deck_videos='push $HOME/Videos/ diogenes:/home/diogenes/Videos/'
 alias push_deck_videos_shared='push $HOME/Videos/shared/ diogenes:/home/diogenes/Videos/shared/'
-alias push_phone_shared='push $HOME/Synthesis/ phone:~/storage/shared/ -e "ssh -p 8022"'
+alias push_phone_shared='push $HOME/Synthesis/ phone:~/storage/shared/ -e "ssh -p 8022" --exclude="/Android/"'

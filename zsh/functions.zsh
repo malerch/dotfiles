@@ -35,6 +35,6 @@ push () {
     local dest="$2"
     shift 2
 
-    echo "📁 Transferring PUSH - $src  $dest"
+    echo "📁 Transferring PUSH - $src   $dest"
     rsync -avh "$@" "$src" "$dest"
 }
