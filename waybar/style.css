@@ -84,6 +84,17 @@ window#waybar {
   border-radius: 1.875px;
 }
 
+#custom-record {
+    padding: 5.625px 11.25px;
+    margin: 5.625px 5.625px;
+    background-color: transparent;
+    border: none;
+    border-radius: 1.875px;
+    color: #afb9cf;
+    font-weight: bold;
+    font-size: 14.25px;
+}
+
 
 /* === Audio ============================================================== */
 
@@ -168,6 +179,15 @@ window#waybar {
   color: #ffffff;
 }
 
+/* === Record ============================================================== */
+
+#custom-record.idle {
+    color: #9cdef2;
+}
+
+#custom-record.recording {
+    color: #bf616a;
+}
 
 /* === Brightness ========================================================== */
 
@@ -196,7 +216,7 @@ window#waybar {
 #custom-workspace-2:hover,
 #custom-workspace-3:hover,
 #custom-workspace-4:hover {
-  color: #fab387; 
+  color: #fab387;
   transition: all 0.2s ease-in-out;
 }
 
@@ -226,6 +246,10 @@ window#waybar {
   transition: all 0.2s ease-in-out;
 }
 
+#custom-record:hover {
+    background-color: #4c566a;
+    transition: background-color 0.2s ease-in-out;
+}
 
 /* === Tooltips ============================================================ */
 
@@ -239,4 +263,3 @@ tooltip {
 tooltip label {
   color: #78bec7;
 }
-

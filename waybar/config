@@ -1,5 +1,5 @@
 // ──────────────────────────────────────────────────────────────────────────
-//  °˖* ૮(  • ᴗ ｡)っ🍸 
+//  °˖* ૮(  • ᴗ ｡)っ🍸
 //  Waybar config
 //  vers. 1.0.0
 // ──────────────────────────────────────────────────────────────────────────
@@ -31,6 +31,7 @@
   ],
 
   "modules-right": [
+    "custom/record",
     "custom/battery",
     "custom/volume",
     "custom/brightness"
@@ -199,6 +200,13 @@
   "custom/squares": {
     "format": " ",
     "tooltip": false
-  }
-}
+  },
 
+  //--- Record -------------------------------------------------------
+  "custom/record": {
+    "exec": "$HOME/.config/waybar/scripts/record-status.sh",
+    "format": "{}",
+    "interval": 1,
+    "on-click": "$HOME/.config/waybar/scripts/record-toggle.sh",
+   }
+}
